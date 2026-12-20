@@ -910,7 +910,7 @@ section #testimonials {
     justify-content: center;
     justify-content: space-between;
 }
-.testimonals__img,
+.testimonials__img,
 .testimonials__description {
     width: 50%;
 }
@@ -1436,7 +1436,7 @@ margin: 0 16px;
     padding: 80px 32px;
 }
 }
-@media (max-wdith: 768px) {
+@media (max-width: 768px) {
     .features {
         justify-content: center;
     
