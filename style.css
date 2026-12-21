@@ -1289,6 +1289,7 @@ MOBILE RESPONSIVENESS ↓
 
 .steps__grid {
     height: 5rem;
+    width: 5rem;
     bottom: -50px;
 }
 
@@ -1335,7 +1336,7 @@ h1 {
 
 .header .row {
     flex-direction: column;
-    align-items:center;
+    align-items: center;
 }
 .header__description,
 .header__img--wrapper {
@@ -1382,6 +1383,9 @@ margin: 0 16px;
 .section__para {
     font-size: 36px;
 }
+.section__title {
+    font-size: 36px;
+}
 .quality__description {
     margin-right: 0px;
     padding-right: 48px;
@@ -1396,6 +1400,7 @@ margin: 0 16px;
 }
 .plans {
     flex-direction: column;
+    align-items: center;
 }
 
 .plan {
@@ -1403,7 +1408,7 @@ margin: 0 16px;
 }
 #features .section__title,
 #pricing .section__title {
-    font-size:48px;
+    font-size: 48px;
 }
 
 #testimonials .container {
@@ -1432,14 +1437,13 @@ margin: 0 16px;
 .start__button {
     padding: 16px 32px;
 }
-.footer {
+footer {
     padding: 80px 32px;
 }
 }
 @media (max-width: 768px) {
     .features {
         justify-content: center;
-    
     }
     .feature {
         width: auto;
@@ -1464,6 +1468,7 @@ margin: 0 16px;
  .quality__img--wrapper,
  .steps__description,
  .steps__img--wrapper,
+ .values__description,
  .values__img,
  .testimonials__description,
  .testimonials__img {
@@ -1491,6 +1496,22 @@ margin: 0 16px;
  }
  .value {
     margin-right:  0px;
+    align-items: center;
+ }
+ #pricing .row {
+    margin-top: 40px;
+ }
+ .testimonials__description {
+    padding-left: 0;
+ }
+ .footer__columns {
+    justify-content: flex-start;
+ }
+ .footer__column {
+    width: calc(100% /3);
+ }
+ .footer__bottom {
+    flex-direction: column;
     align-items: center;
  }
  .footer__copyright,
@@ -1537,11 +1558,11 @@ margin: 0 16px;
     letter-spacing: 0.05em;
 }
 .section__title {
-    font-size:30px;
+    font-size: 30px;
 }
 #features .section__title,
 #pricing .section__title {
-    font-size:36px;
+    font-size: 36px;
 }
 .feature__row {
     flex-direction: column;
@@ -1552,6 +1573,10 @@ margin: 0 16px;
     letter-spacing: 0.025em;
     line-height: 1;
 }
+.feature__text {
+margin-left: 0px;
+margin-top: 16px;
+}
 .feature__para {
     margin-top: 4px;
     line-height: 2;
@@ -1559,7 +1584,7 @@ margin: 0 16px;
 #steps .section__title {
     margin: 16px 0 0 0;
 }
-#steps__list {
+.steps__list {
     margin-top: 48px;
 }
 .btn {
@@ -1610,7 +1635,7 @@ margin: 0 16px;
     padding: 12px 24px;
     font-size: 14px;
 }
-.star__button:noth-child(2) {
+.start__button:nth-child(2) {
     margin-top: 16px;
 }
 main {
