@@ -17,21 +17,6 @@ body {
     overflow-x: hidden;
 }
 
-a {
-    display: inline; 
-    text-decoration: none;
-}
-
-img {
-    width: 100%;
-}
-
-h1 {
-    font-size: 48px;
-    color: #1a202c;
-    line-height: 1.25;
-}
-
 .row {
     width: 100%;
     max-width: 1280px;
@@ -46,6 +31,21 @@ h1 {
 
 .container {
     padding: 96px 0;
+}
+
+a {
+    display: inline; 
+    text-decoration: none;
+}
+
+img {
+    width: 100%;
+}
+
+h1 {
+    font-size: 48px;
+    color: #1a202c;
+    line-height: 1.25;
 }
 
 .purple {
@@ -74,7 +74,7 @@ p {
     letter-spacing: 0.025em;
 }
 
-#features .section_title,
+#features .section__title,
 #pricing .secetion__title {
     text-align: center;
 }
@@ -1319,7 +1319,7 @@ h1 {
     padding-left: 2rem;
     padding-right: 2rem;
 }
-.testimonals__img {
+.testimonias__img {
     width: 40%;
 }
 .testimonials__description {
