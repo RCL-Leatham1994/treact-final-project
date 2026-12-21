@@ -1334,7 +1334,7 @@ h1 {
     display: block;
   }
 
-.header .row {
+header .row {
     flex-direction: column;
     align-items: center;
 }
@@ -1381,7 +1381,7 @@ margin: 0 16px;
     max-width: none;
 }
 .section__para {
-    font-size: 36px;
+    font-size: 16px;
 }
 .section__title {
     font-size: 36px;
@@ -1483,7 +1483,7 @@ footer {
     flex-direction: column;
     align-items: center;
  }
- .steps__description {
+ .step__description {
     margin-top: 12px;
     margin-left: 0;
  }
@@ -1533,7 +1533,7 @@ footer {
     padding: 80px 0;
 }
 .nav__logo {
-    padding: 80px 0;
+    padding: 8px 0;
     padding-bottom: 4px;
 }
 .header__email {
